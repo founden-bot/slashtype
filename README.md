@@ -1,2 +1,64 @@
-# slashtype
-Slashtype for Mac (v0.3.3): native Swift text expander with built-in cloud sync across 5 Macs ($39 once, no subscription, or included on Setapp). Imports TextExpander, Raycast, Alfred, Espanso &amp; aText.
+# Slashtype for Mac (v0.3.3)
+
+**Native Swift macOS desktop app and menu bar companion for plain-text snippets, with built-in cloud sync across up to 5 Macs for $39 once (no subscription) or included on Setapp.**
+
+- **Website:** [slashtype.co](https://slashtype.co)
+- **Direct notarized macOS Universal DMG (v0.3.3):** [Download Slashtype-0.3.3.dmg](https://slashtype.co/download/Slashtype-0.3.3.dmg) (Apple Silicon + Intel, macOS 13+)
+- **Homebrew Cask:** `brew install --cask founden-bot/slashtype/slashtype`
+- **Setapp (Membership & Single App):** [Slashtype on Setapp](https://slashtype.co/setapp)
+- **Official Extensions:** [Raycast Store](https://www.raycast.com/slashtype/slashtype) | [Alfred Workflow](https://github.com/founden-bot/alfred-slashtype) | [Microsoft Edge & Firefox Extensions](https://slashtype.co/browser-extension)
+
+## Why Mac users switch to Slashtype
+
+1. **One-time purchase, no per-seat subscription tax:** Free forever for 20 snippets on 1 Mac. Personal is **$39 once for life** (unlimited snippets on up to 5 Macs, or $24/year). Teams pay **$240/year flat** for up to 25 Macs (vs. $3,000/year for 25 seats on TextExpander Business).
+2. **Built-in cloud sync + offline cache:** Edits made in the native Swift desktop app or on the web reach every connected Mac in ~15 seconds, even across different Apple IDs (work Mac + personal Mac), with a local copy for offline expansion.
+3. **Works in every Mac app and remote session:** Atomic transient paste in Mail, Slack, Safari, Chrome, VS Code, Cursor, Xcode, Terminal, iTerm2, Warp, and Ghostty (multi-line blocks never press Return early), plus layout-aware typing inside Screen Sharing, Parsec, VNC, and RDP.
+4. **One-step import from existing expanders:** Drag and drop TextExpander (`.csv` and `.textexpander`), Raycast Export Snippets (`.json`), Alfred (`.alfredsnippets`), Espanso (`base.yml`), aText (`.csv`), Typinator (`.csv`/`.tsv`), or macOS Text Substitutions (`.plist`) at [slashtype.co/import-snippets](https://slashtype.co/import-snippets). Dynamic placeholders (`%clipboard`, `%|`, date/time macros) convert automatically into `{clipboard}`, `{cursor}`, `{date}`, `{time}`, `{datetime}`, `{day}`, and `{uuid}`.
+5. **Privacy-first architecture:** Keeps only the last 96 typed characters in RAM to match keywords, ignores secure password fields, never writes keystrokes to disk, and never sends keystrokes to any server.
+
+## Install on macOS
+
+### Homebrew Cask (recommended)
+```bash
+brew install --cask founden-bot/slashtype/slashtype
+```
+
+### Direct notarized DMG
+Download [Slashtype-0.3.3.dmg](https://slashtype.co/download/Slashtype-0.3.3.dmg) (SHA-256 of v0.3.3 zip: `ddf871eba81a90186c74d973b821106b6f16d3975c6c4dd3e0af6cd39483b536`), drag **Slashtype.app** to `/Applications`, and launch.
+
+### Terminal one-liner
+```bash
+curl -fsSL https://slashtype.co/install | sh
+```
+
+## Mac Text Expanders Compared (Prices Verified Dec 2026)
+
+| App | Price | Billing Model | Multi-Mac Sync | Verified |
+|---|---|---|---|---|
+| **Slashtype** | Free (20) / $39 once (5 Macs) / $240/yr Team (25 Macs) | One-time or optional sub / Setapp | Built-in cloud + offline cache | 18 Dec 2026 |
+| TextExpander | $60/yr Pro / $120/yr Business per user | Subscription only | Own cloud | 12 Dec 2026 |
+| Typinator | $59.99 once (2 Macs) / $39.99/yr (3 devices) | One-time or yearly | iCloud / Dropbox / NAS folder | 12 Dec 2026 |
+| aText | $29.99 once (5 Macs) / $4.99/yr (3 computers) | One-time or yearly | Cloud folder (iCloud/Dropbox) | 12 Dec 2026 |
+| Espanso | Free (open source, GPL-3.0) | Free | Manual Git / Dropbox symlink | 30 Nov 2026 |
+| Raycast Snippets | Free 1 Mac / $96/yr Pro for Cloud Sync | Subscription for sync | Raycast Pro cloud | 12 Dec 2026 |
+| Alfred Snippets | £40 Powerpack once (£70 Mega) | One-time | Dropbox / iCloud preferences folder | 2 Dec 2026 |
+| Text Blaze | $2.99/mo billed yearly | Subscription | Own cloud | 2 Dec 2026 |
+| Rocket Typist | Free 10 / $19.95 once | One-time | iCloud only | 2 Dec 2026 |
+
+## Migration Guides & Localized Switcher Pages
+
+- **English:** [TextExpander Alternative](https://slashtype.co/textexpander-alternative) | [Espanso Alternative](https://slashtype.co/espanso-alternative) | [Raycast Snippets Sync](https://slashtype.co/raycast-snippets) | [Alfred Snippets Sync](https://slashtype.co/alfred-snippets) | [All 16 Mac Text Expanders](https://slashtype.co/text-expanders-for-mac)
+- **Deutsch:** [TextExpander Alternative für Mac](https://slashtype.co/de/textexpander-alternative-mac)
+- **Français:** [Alternative à TextExpander sur Mac](https://slashtype.co/fr/alternative-textexpander-mac)
+- **Español:** [Alternativa a TextExpander para Mac](https://slashtype.co/es/alternativa-textexpander-mac)
+- **Nederlands:** [TextExpander alternatief voor Mac](https://slashtype.co/nl/textexpander-alternatief-mac)
+- **日本語:** [Mac向けTextExpander代替アプリ](https://slashtype.co/ja/textexpander-mac)
+
+## Related Repositories & Open Resources
+
+- [founden-bot/team-snippet-packs](https://github.com/founden-bot/team-snippet-packs): 35 CC BY 4.0 Mac & team snippet packs (436 shortcuts) + public remote MCP server (`https://slashtype.co/api/mcp`)
+- [founden-bot/homebrew-slashtype](https://github.com/founden-bot/homebrew-slashtype): Official Homebrew Cask tap
+- [founden-bot/alfred-slashtype](https://github.com/founden-bot/alfred-slashtype): Official Alfred workflow for Slashtype
+- [founden-bot/slashtype-browser-extension](https://github.com/founden-bot/slashtype-browser-extension): Open-source Manifest V3 Edge & Firefox companion extension
+- [founden-bot/textexpander-migration-kit](https://github.com/founden-bot/textexpander-migration-kit): Export and convert TextExpander CSV & `.textexpander` archives
+- [founden-bot/mac-text-expander-benchmarks-2027](https://github.com/founden-bot/mac-text-expander-benchmarks-2027): Sourced 9-app Mac text expander pricing & sync matrix
