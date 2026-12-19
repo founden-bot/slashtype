@@ -1,9 +1,9 @@
-# Slashtype for Mac (v0.3.3)
+# Slashtype for Mac (v0.3.4)
 
 **Native Swift macOS desktop app and menu bar companion for plain-text snippets, with built-in cloud sync across up to 5 Macs for $39 once (no subscription) or included on Setapp.**
 
 - **Website:** [slashtype.co](https://slashtype.co)
-- **Direct notarized macOS Universal DMG (v0.3.3):** [Download Slashtype-0.3.3.dmg](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) (Apple Silicon + Intel, macOS 13+)
+- **Direct notarized macOS Universal DMG (v0.3.4):** [Download Slashtype-0.3.4.dmg](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) (Apple Silicon + Intel, macOS 13+)
 - **Homebrew Cask:** `brew install --cask founden-bot/slashtype/slashtype`
 - **Setapp (Membership & Single App):** [Slashtype on Setapp](https://slashtype.co/setapp)
 - **Official Extensions:** [Raycast Store](https://www.raycast.com/slashtype/slashtype) | [Alfred Workflow](https://github.com/founden-bot/alfred-slashtype) | [Microsoft Edge & Firefox Extensions](https://slashtype.co/browser-extension)
@@ -24,7 +24,7 @@ brew install --cask founden-bot/slashtype/slashtype
 ```
 
 ### Direct notarized DMG
-Download [Slashtype-0.3.3.dmg](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) (SHA-256 of v0.3.3 zip: `ddf871eba81a90186c74d973b821106b6f16d3975c6c4dd3e0af6cd39483b536`), drag **Slashtype.app** to `/Applications`, and launch.
+Download [Slashtype-0.3.4.dmg](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) (SHA-256 of v0.3.4 zip: `ddf871eba81a90186c74d973b821106b6f16d3975c6c4dd3e0af6cd39483b536`), drag **Slashtype.app** to `/Applications`, and launch.
 
 ### Terminal one-liner
 ```bash
