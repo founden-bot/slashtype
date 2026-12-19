@@ -62,3 +62,13 @@ curl -fsSL https://slashtype.co/install | sh
 - [founden-bot/slashtype-browser-extension](https://github.com/founden-bot/slashtype-browser-extension): Open-source Manifest V3 Edge & Firefox companion extension
 - [founden-bot/textexpander-migration-kit](https://github.com/founden-bot/textexpander-migration-kit): Export and convert TextExpander CSV & `.textexpander` archives
 - [founden-bot/mac-text-expander-benchmarks-2027](https://github.com/founden-bot/mac-text-expander-benchmarks-2027): Sourced 9-app Mac text expander pricing & sync matrix
+
+## AI Assistants & Remote MCP Server (Claude, ChatGPT, Cursor)
+
+Connect Slashtype's public, read-only Streamable HTTP MCP server to browse 35 CC BY 4.0 Mac & team snippet packs (436 shortcuts), convert snippet libraries between TextExpander, Raycast, Alfred, Espanso, aText, and macOS `.plist`, and audit shortcut triggers for collisions:
+
+- **One-click Claude Custom Connector:** [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Slashtype&connectorUrl=https%3A%2F%2Fslashtype.co%2Fapi%2Fmcp)
+- **Full Remote MCP Endpoint (no auth):** `https://slashtype.co/api/mcp`
+- **Compact Utility MCP Endpoint (5 tools, no auth):** `https://slashtype.co/api/mcp/plugin`
+- **Claude Code CLI:** `claude mcp add --transport http slashtype https://slashtype.co/api/mcp`
+- **2027 Mac Text Expanders Guide (16 Apps):** [slashtype.co/text-expanders-for-mac](https://slashtype.co/text-expanders-for-mac)
