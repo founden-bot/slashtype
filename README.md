@@ -1,11 +1,11 @@
 # Slashtype for Mac (v0.3.6)
 
-**Native Swift macOS desktop app and menu bar companion for plain-text snippets, with built-in cloud sync across up to 5 Macs for $39 once (no subscription) or included on Setapp.**
+**Native Swift macOS desktop app and menu bar companion for plain-text snippets, with built-in cloud sync across up to 5 Macs for $39 once direct (no subscription). Setapp sells a separate edition for up to 3 Macs.**
 
 - **Website:** [slashtype.co](https://slashtype.co)
 - **Direct notarized macOS Universal DMG:** [Download Slashtype for Mac](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) (Apple Silicon + Intel, macOS 13+)
 - **Homebrew Cask:** `brew install --cask founden-bot/slashtype/slashtype`
-- **Setapp (Membership & Single App):** [Slashtype on Setapp](https://slashtype.co/setapp)
+- **Setapp standalone app (up to 3 Macs):** [Slashtype on Setapp](https://slashtype.co/setapp?utm_source=github-slashtype&utm_medium=readme&utm_campaign=mac-editions)
 - **Official Extensions:** [Raycast Store](https://www.raycast.com/slashtype/slashtype) | [Alfred Workflow](https://github.com/founden-bot/alfred-slashtype) | [Microsoft Edge & Firefox Extensions](https://slashtype.co/browser-extension)
 
 ## Why Mac users switch to Slashtype
@@ -41,7 +41,7 @@ curl -fsSL https://slashtype.co/install | sh
 
 | App | Price | Billing Model | Multi-Mac Sync | Verified |
 |---|---|---|---|---|
-| **Slashtype** | Free (20) / $39 once (5 Macs) / $240/yr Team (25 Macs) | One-time or optional sub / Setapp | Built-in cloud + offline cache | 18 Dec 2026 |
+| **Slashtype** | Free (20) / $39 once (5 Macs) / $240/yr Team (25 Macs) | One-time or optional subscription | Built-in cloud + offline cache | 18 Dec 2026 |
 | TextExpander | $60/yr Pro / $120/yr Business per user | Subscription only | Own cloud | 12 Dec 2026 |
 | Typinator | $59.99 once (2 Macs) / $39.99/yr (3 devices) | One-time or yearly | iCloud / Dropbox / NAS folder | 12 Dec 2026 |
 | aText | $29.99 once (5 Macs) / $4.99/yr (3 computers) | One-time or yearly | Cloud folder (iCloud/Dropbox) | 12 Dec 2026 |
