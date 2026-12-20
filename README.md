@@ -1,9 +1,9 @@
-# Slashtype for Mac (v0.3.5)
+# Slashtype for Mac (v0.3.6)
 
 **Native Swift macOS desktop app and menu bar companion for plain-text snippets, with built-in cloud sync across up to 5 Macs for $39 once (no subscription) or included on Setapp.**
 
 - **Website:** [slashtype.co](https://slashtype.co)
-- **Direct notarized macOS Universal DMG (v0.3.5):** [Download Slashtype-0.3.5.dmg](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) (Apple Silicon + Intel, macOS 13+)
+- **Direct notarized macOS Universal DMG:** [Download Slashtype for Mac](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) (Apple Silicon + Intel, macOS 13+)
 - **Homebrew Cask:** `brew install --cask founden-bot/slashtype/slashtype`
 - **Setapp (Membership & Single App):** [Slashtype on Setapp](https://slashtype.co/setapp)
 - **Official Extensions:** [Raycast Store](https://www.raycast.com/slashtype/slashtype) | [Alfred Workflow](https://github.com/founden-bot/alfred-slashtype) | [Microsoft Edge & Firefox Extensions](https://slashtype.co/browser-extension)
@@ -24,7 +24,13 @@ brew install --cask founden-bot/slashtype/slashtype
 ```
 
 ### Direct notarized DMG
-Download [Slashtype-0.3.5.dmg](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) (SHA-256 of v0.3.5 zip: `ecab63cb2b62273378a2e0d02aa824dc76e82a5172c722d5eda4f4dd6c66b148`), drag **Slashtype.app** to `/Applications`, and launch.
+Download the [notarized disk image](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) and drag **Slashtype.app** into Applications. For this exact version, the [signed ZIP](https://github.com/founden-bot/slashtype/releases/download/v0.3.6/Slashtype-0.3.6.zip) has SHA-256 `0d1866a80d4e61454950ab1f7b4924ee6d85f1c1c9209c57c6017b1aed133f8a`.
+
+### Connect your library
+
+1. Open Slashtype from Applications and choose **Connect in Browser**.
+2. Create your free library or sign in. Check that the codes match before choosing **Connect**. You can also [start your library while the app downloads](https://slashtype.co/app?setup=mac).
+3. Allow Slashtype in **System Settings → Privacy & Security → Accessibility**. If you added the starter snippets, type `/date` in Notes to try one.
 
 ### Terminal one-liner
 ```bash
