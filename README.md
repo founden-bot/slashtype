@@ -1,4 +1,4 @@
-# Slashtype for Mac (v0.3.6)
+# Slashtype for Mac
 
 **Native Swift macOS desktop app and menu bar companion for plain-text snippets, with built-in cloud sync across up to 5 Macs for $39 once direct (no subscription). Setapp sells a separate edition for up to 3 Macs.**
 
@@ -11,10 +11,11 @@
 ## Why Mac users switch to Slashtype
 
 1. **One-time purchase, no per-seat subscription tax:** Free forever for 20 snippets on 1 Mac. Personal is **$39 once for life** (unlimited snippets on up to 5 Macs, or $24/year). Teams pay **$240/year flat** for up to 25 Macs (vs. $3,000/year for 25 seats on TextExpander Business).
-2. **Built-in cloud sync + offline cache:** Edits made in the native Swift desktop app or on the web reach every connected Mac in ~15 seconds, even across different Apple IDs (work Mac + personal Mac), with a local copy for offline expansion.
-3. **Works in every Mac app and remote session:** Atomic transient paste in Mail, Slack, Safari, Chrome, VS Code, Cursor, Xcode, Terminal, iTerm2, Warp, and Ghostty (multi-line blocks never press Return early), plus layout-aware typing inside Screen Sharing, Parsec, VNC, and RDP.
-4. **One-step import from existing expanders:** Drag and drop TextExpander (`.csv` and `.textexpander`), Raycast Export Snippets (`.json`), Alfred (`.alfredsnippets`), Espanso (`base.yml`), aText (`.csv`), Typinator (`.csv`/`.tsv`), or macOS Text Substitutions (`.plist`) at [slashtype.co/import-snippets](https://slashtype.co/import-snippets). Dynamic placeholders (`%clipboard`, `%|`, date/time macros) convert automatically into `{clipboard}`, `{cursor}`, `{date}`, `{time}`, `{datetime}`, `{day}`, and `{uuid}`.
-5. **Privacy-first architecture:** Keeps only the last 96 typed characters in RAM to match keywords, ignores secure password fields, never writes keystrokes to disk, and never sends keystrokes to any server.
+2. **Works the moment you open it:** no account needed. It starts with three ready snippets and keeps up to 20 of your own on your Mac for free. It speaks 29 languages.
+3. **Built-in cloud sync + offline cache:** Edits made in the native Swift desktop app or on the web reach every connected Mac in ~15 seconds, even across different Apple IDs (work Mac + personal Mac), with a local copy for offline expansion.
+4. **Works in every Mac app and remote session:** Mail, Slack, Safari, Chrome, VS Code, Cursor, Xcode, Terminal, iTerm2, Warp, and Ghostty, plus layout-aware typing inside Screen Sharing, Parsec, VNC, and RDP.
+5. **One-step import from existing expanders:** Drag and drop TextExpander (`.csv` and `.textexpander`), Raycast Export Snippets (`.json`), Alfred (`.alfredsnippets`), Espanso (`base.yml`), aText (`.csv`), Typinator (`.csv`/`.tsv`), or macOS Text Substitutions (`.plist`) at [slashtype.co/import-snippets](https://slashtype.co/import-snippets). Dynamic placeholders (`%clipboard`, `%|`, date/time macros) convert automatically into `{clipboard}`, `{cursor}`, `{date}`, `{time}`, `{datetime}`, `{day}`, and `{uuid}`.
+6. **Privacy-first architecture:** Keeps only the last 96 typed characters in RAM to match keywords, ignores secure password fields, never writes keystrokes to disk, and never sends keystrokes to any server.
 
 ## Install on macOS
 
@@ -24,13 +25,13 @@ brew install --cask founden-bot/slashtype/slashtype
 ```
 
 ### Direct notarized DMG
-Download the [notarized disk image](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) and drag **Slashtype.app** into Applications. For this exact version, the [signed ZIP](https://github.com/founden-bot/slashtype/releases/download/v0.3.6/Slashtype-0.3.6.zip) has SHA-256 `0d1866a80d4e61454950ab1f7b4924ee6d85f1c1c9209c57c6017b1aed133f8a`.
+Download the [notarized disk image](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) and drag **Slashtype.app** into Applications. For this exact version, the [signed ZIP](https://github.com/founden-bot/slashtype/releases/download/v0.3.17/Slashtype-0.3.17.zip) (0.3.17) has SHA-256 `e05c6e63d14efe26eaaf0b3537452f9082f6e61c1acf27e79824d1faebe93c69`.
 
-### Connect your library
+### Start
 
-1. Open Slashtype from Applications and choose **Connect in Browser**.
-2. Create your free library or sign in. Check that the codes match before choosing **Connect**. You can also [start your library while the app downloads](https://slashtype.co/app?setup=mac).
-3. Allow Slashtype in **System Settings → Privacy & Security → Accessibility**. If you added the starter snippets, type `/date` in Notes to try one.
+1. Open Slashtype from Applications. Three ready snippets are there; add your own.
+2. Allow Slashtype in **System Settings → Privacy & Security → Accessibility**, then type `/date` in Notes to try one.
+3. Want your snippets on every Mac? Choose **Connect** in the app, create a free library or sign in, and check that the codes match. Your snippets come along.
 
 ### Terminal one-liner
 ```bash
