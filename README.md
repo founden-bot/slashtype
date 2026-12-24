@@ -25,7 +25,7 @@ brew install --cask founden-bot/slashtype/slashtype
 ```
 
 ### Direct notarized DMG
-Download the [notarized disk image](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) and drag **Slashtype.app** into Applications. For this exact version, the [signed ZIP](https://github.com/founden-bot/slashtype/releases/download/v0.3.17/Slashtype-0.3.17.zip) (0.3.17) has SHA-256 `e05c6e63d14efe26eaaf0b3537452f9082f6e61c1acf27e79824d1faebe93c69`.
+Download the [notarized disk image](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) and drag **Slashtype.app** into Applications. For this exact version, the [signed ZIP](https://github.com/founden-bot/slashtype/releases/download/v0.3.18/Slashtype-0.3.18.zip) (0.3.18) has SHA-256 `8eb64430995fd637ece8f366af32c69d6707d49b0c85b2c93cb1ecb870896327`.
 
 ### Start
 
@@ -67,6 +67,8 @@ curl -fsSL https://slashtype.co/install | sh
 - [founden-bot/homebrew-slashtype](https://github.com/founden-bot/homebrew-slashtype): Official Homebrew Cask tap
 - [founden-bot/alfred-slashtype](https://github.com/founden-bot/alfred-slashtype): Official Alfred workflow for Slashtype
 - [founden-bot/slashtype-browser-extension](https://github.com/founden-bot/slashtype-browser-extension): Open-source Manifest V3 Edge & Firefox companion extension
+- [founden-bot/slashtype-vscode](https://github.com/founden-bot/slashtype-vscode): Open-source VS Code, Cursor & Windsurf `.vsix` extension (inline `/keyword` expansion, URL/path-safe)
+- **Windows, Email & B2B Team Integrations (one shared library, $240/yr flat for 25 computers):** [Windows](https://slashtype.co/windows) | [Slack](https://slashtype.co/slack) | [Zendesk](https://slashtype.co/zendesk) | [Crisp](https://slashtype.co/crisp) | [Intercom](https://slashtype.co/intercom) | [LiveChat](https://slashtype.co/livechat) | [Front](https://slashtype.co/front) | [Help Scout](https://slashtype.co/helpscout) | [Missive](https://slashtype.co/missive) | [Pipedrive](https://slashtype.co/pipedrive) | [Trello](https://slashtype.co/trello) | [Gmail](https://slashtype.co/gmail) | [Outlook](https://slashtype.co/outlook) | [Thunderbird](https://slashtype.co/thunderbird)
 - [founden-bot/textexpander-migration-kit](https://github.com/founden-bot/textexpander-migration-kit): Export and convert TextExpander CSV & `.textexpander` archives
 - [founden-bot/mac-text-expander-benchmarks-2027](https://github.com/founden-bot/mac-text-expander-benchmarks-2027): Sourced 9-app Mac text expander pricing & sync matrix
 
