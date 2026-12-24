@@ -6,7 +6,9 @@
 - **Direct notarized macOS Universal DMG:** [Download Slashtype for Mac](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) (Apple Silicon + Intel, macOS 13+)
 - **Homebrew Cask:** `brew install --cask founden-bot/slashtype/slashtype`
 - **Setapp standalone app (up to 3 Macs):** [Slashtype on Setapp](https://slashtype.co/setapp?utm_source=github-slashtype&utm_medium=readme&utm_campaign=mac-editions)
-- **Official Extensions:** [Raycast Store](https://www.raycast.com/slashtype/slashtype) | [Alfred Workflow](https://github.com/founden-bot/alfred-slashtype) | [Microsoft Edge & Firefox Extensions](https://slashtype.co/browser-extension)
+- **Official Extensions & Launchers:** [Raycast Store](https://www.raycast.com/slashtype/slashtype) | [Alfred Workflow](https://github.com/founden-bot/alfred-slashtype) | [PopClip Extension](https://slashtype.co/download/Slashtype.popclipextz) | [Flow Launcher (Windows)](https://github.com/founden-bot/slashtype-flow-launcher) | [Firefox & Edge Extensions](https://slashtype.co/browser-extension)
+- **Editors & Notes:** [VS Code / Cursor](https://github.com/founden-bot/slashtype-vscode) | [JetBrains IDEs](https://github.com/founden-bot/slashtype-jetbrains) | [Sublime Text](https://github.com/founden-bot/slashtype-sublime) | [Neovim](https://github.com/founden-bot/slashtype.nvim) | [Emacs](https://github.com/founden-bot/slashtype.el) | [Obsidian](https://github.com/founden-bot/slashtype-obsidian) | [Logseq](https://github.com/founden-bot/slashtype-logseq) | [SiYuan](https://slashtype.co/siyuan)
+- **Desktop & Mobile:** [Windows](https://github.com/founden-bot/slashtype-windows) | [Android](https://github.com/founden-bot/slashtype-android) | [iPhone & iPad](https://slashtype.co/iphone)
 
 ## Why Mac users switch to Slashtype
 
