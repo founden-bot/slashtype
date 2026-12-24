@@ -5,6 +5,9 @@
 // keywords: text expander snippets shortcuts templates slashtype
 // popclip version: 6260
 // icon: symbol:slash.circle
+// app:
+//   name: Slashtype
+//   link: https://slashtype.co
 
 export function action(input: Input) {
   const text = input.text.trim();
