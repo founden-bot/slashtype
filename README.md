@@ -31,7 +31,7 @@ Download the [notarized disk image](https://slashtype.co/download/Slashtype.dmg?
 
 1. Open Slashtype from Applications. Three ready snippets are there; add your own.
 2. Allow Slashtype in **System Settings → Privacy & Security → Accessibility**, then type `/date` in Notes to try one.
-3. Want your snippets on every Mac? Choose **Connect** in the app, create a free library or sign in, and check that the codes match. Your snippets come along.
+3. Want to edit in your browser or sync across up to 5 Macs with Personal ($39 once)? Choose **Connect** in the app, sign in or create an account, and check that the codes match. Your snippets come along.
 
 ### Terminal one-liner
 ```bash
