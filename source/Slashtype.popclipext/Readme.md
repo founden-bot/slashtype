@@ -1,16 +1,18 @@
 # Save to Slashtype (PopClip Extension)
 
-Turn any highlighted text in any Mac app into a reusable `/keyword` snippet in [Slashtype](https://slashtype.co).
+Turn text you select in any Mac app into a reusable `/keyword` snippet in [Slashtype](https://slashtype.co).
 
 ## How it works
 
-1. Highlight any email reply, address, code snippet, or template on your Mac.
+1. Select an email reply, an address, a piece of code or any other text on your Mac.
 2. Click **Save to Slashtype** in the PopClip bar.
-3. Slashtype opens your web library with the selected text pre-filled so you can pick a `/keyword` and save it across your Macs, Windows PCs, browsers, and editors.
+3. Your Slashtype library opens in your browser with that text in a new snippet. Give it a `/keyword`, press Save, and from then on Slashtype types the text wherever you type the keyword.
+
+You need a Slashtype library, which is free for 20 snippets. If you are not signed in, you sign in or create one first, and your text is there when the library opens.
 
 ## Privacy
 
-This extension sends the selected text to `https://slashtype.co/app` in your default browser only when you explicitly click the PopClip action. It makes no background network requests and stores no data.
+Nothing leaves your Mac until you press Save. The click opens `https://slashtype.co/app` in your browser with the selected text after the `#` of the address, a part your browser never sends to the website. When you press Save, the text is stored in your Slashtype library on our servers. The extension itself makes no network requests and keeps nothing.
 
 ## Changelog
 
