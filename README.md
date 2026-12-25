@@ -9,6 +9,7 @@
 - **Official Extensions & Launchers:** [Raycast Store](https://www.raycast.com/slashtype/slashtype) | [Alfred Workflow](https://github.com/founden-bot/alfred-slashtype) | [PopClip Extension](https://slashtype.co/download/Slashtype.popclipextz) | [Flow Launcher (Windows)](https://github.com/founden-bot/slashtype-flow-launcher) | [Firefox & Edge Extensions](https://slashtype.co/browser-extension)
 - **Editors & Notes:** [VS Code / Cursor](https://github.com/founden-bot/slashtype-vscode) | [JetBrains IDEs](https://github.com/founden-bot/slashtype-jetbrains) | [Sublime Text](https://github.com/founden-bot/slashtype-sublime) | [Neovim](https://github.com/founden-bot/slashtype.nvim) | [Emacs](https://github.com/founden-bot/slashtype.el) | [Obsidian](https://github.com/founden-bot/slashtype-obsidian) | [Logseq](https://github.com/founden-bot/slashtype-logseq) | [SiYuan](https://github.com/founden-bot/slashtype-siyuan)
 - **Desktop & Mobile:** [Windows](https://github.com/founden-bot/slashtype-windows) | [Android](https://github.com/founden-bot/slashtype-android) | [iPhone & iPad](https://slashtype.co/iphone)
+- **Atlassian Cloud & Team Apps:** [Confluence Cloud](https://slashtype.co/confluence) | [Jira Issue Templates](https://slashtype.co/jira-issue-templates) | [Jira Service Management](https://slashtype.co/jira) | [Pipedrive](https://slashtype.co/pipedrive) | [Front](https://slashtype.co/front) | [Slack](https://slashtype.co/slack) | [Zendesk](https://slashtype.co/zendesk)
 
 ## Why Mac users switch to Slashtype
 
