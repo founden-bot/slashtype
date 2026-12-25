@@ -87,3 +87,12 @@ Connect Slashtype's public, read-only Streamable HTTP MCP server to browse 35 CC
 - **Compact Utility MCP Endpoint (5 tools, no auth):** `https://slashtype.co/api/mcp/plugin`
 - **Claude Code CLI:** `claude mcp add --transport http slashtype https://slashtype.co/api/mcp`
 - **2027 Mac Text Expanders Guide (16 Apps):** [slashtype.co/text-expanders-for-mac](https://slashtype.co/text-expanders-for-mac)
+
+## Local-Only Mode & Clinical Charting (SimplePractice, JaneApp, TherapyNotes)
+
+From **v0.3.17+** (and **Tab-through `[blanks]` from v0.3.20**), Slashtype runs completely locally on Mac without an account:
+
+- **20 local templates free with zero cloud sync:** Kept in `~/Library/Application Support/Slashtype/own.json` (readable only by your macOS user account). Unlimited local-only templates on one Mac are available via [Setapp](https://slashtype.co/setapp?utm_source=github-slashtype).
+- **96-character RAM-only buffer:** Never logs keystrokes to disk and never transmits what you type into browser EHRs (**SimplePractice, JaneApp, TherapyNotes, Practice Better, Elation, Athenahealth**). Pastes with `currentHostOnly` (off Universal Clipboard) and restores your prior clipboard immediately.
+- **20 zero-PHI clinical dot-phrases (SOAP, DAP, BIRP, GIRP, MSE, telehealth check, intake, safety screen, after-visit summary, medication follow-up):** [slashtype.co/clinical-notes-text-expander-mac](https://slashtype.co/clinical-notes-text-expander-mac?utm_source=github-slashtype)
+- **HIPAA / BAA honesty:** Slashtype is not a HIPAA Business Associate and does not sign BAAs. Keep zero patient identifiers or PHI inside snippets; store blank structural shells only and enter patient details directly inside your EHR.
