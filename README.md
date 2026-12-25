@@ -56,7 +56,7 @@ curl -fsSL https://slashtype.co/install | sh
 
 ## Migration Guides & Localized Switcher Pages
 
-- **English:** [TextExpander Alternative](https://slashtype.co/textexpander-alternative) | [Espanso Alternative](https://slashtype.co/espanso-alternative) | [Raycast Snippets Sync](https://slashtype.co/raycast-snippets) | [Alfred Snippets Sync](https://slashtype.co/alfred-snippets) | [All 16 Mac Text Expanders](https://slashtype.co/text-expanders-for-mac)
+- **English:** [TextExpander Alternative](https://slashtype.co/textexpander-alternative) | [TextExpander vs Raycast Pro (2027)](https://slashtype.co/textexpander-vs-raycast-snippets) | [Espanso Alternative](https://slashtype.co/espanso-alternative) | [Raycast Snippets Sync](https://slashtype.co/raycast-snippets) | [Alfred Snippets Sync](https://slashtype.co/alfred-snippets) | [All 16 Mac Text Expanders](https://slashtype.co/text-expanders-for-mac)
 - **Deutsch:** [TextExpander Alternative für Mac](https://slashtype.co/de/textexpander-alternative-mac)
 - **Français:** [Alternative à TextExpander sur Mac](https://slashtype.co/fr/alternative-textexpander-mac)
 - **Español:** [Alternativa a TextExpander para Mac](https://slashtype.co/es/alternativa-textexpander-mac)
@@ -65,12 +65,12 @@ curl -fsSL https://slashtype.co/install | sh
 
 ## Related Repositories & Open Resources
 
-- [founden-bot/team-snippet-packs](https://github.com/founden-bot/team-snippet-packs): 35 CC BY 4.0 Mac & team snippet packs (436 shortcuts) + public remote MCP server (`https://slashtype.co/api/mcp`)
+- [founden-bot/team-snippet-packs](https://github.com/founden-bot/team-snippet-packs): 36 CC BY 4.0 Mac & team snippet packs (499 shortcuts) + public remote MCP server (`https://slashtype.co/api/mcp`)
 - [founden-bot/homebrew-slashtype](https://github.com/founden-bot/homebrew-slashtype): Official Homebrew Cask tap
 - [founden-bot/alfred-slashtype](https://github.com/founden-bot/alfred-slashtype): Official Alfred workflow for Slashtype
 - [founden-bot/slashtype-browser-extension](https://github.com/founden-bot/slashtype-browser-extension): Open-source Manifest V3 Edge & Firefox companion extension
 - [founden-bot/slashtype-vscode](https://github.com/founden-bot/slashtype-vscode): Official [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=slashtype.slashtype) & `.vsix` extension for VS Code, Cursor & Windsurf (inline `/keyword` expansion, URL/path-safe)
-- [founden-bot/slashtype-jetbrains](https://github.com/founden-bot/slashtype-jetbrains): Open-source JetBrains IDEs `.zip` plugin (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider — IntelliJ Platform 2023.1+)
+- [founden-bot/slashtype-jetbrains](https://github.com/founden-bot/slashtype-jetbrains): Open-source JetBrains IDEs `.zip` plugin (IntelliJ IDEA, WebStorm, PyCharm, GoLand, Rider - IntelliJ Platform 2023.1+)
 - **Sublime Text 3 & 4** (`.zip` / Package Control): [slashtype.co/sublime](https://slashtype.co/sublime) · [founden-bot/slashtype-sublime](https://github.com/founden-bot/slashtype-sublime)
 - **Neovim 0.8+** (`lazy.nvim` / `vim-plug` / optional `nvim-cmp` source): [slashtype.co/neovim](https://slashtype.co/neovim) · [founden-bot/slashtype.nvim](https://github.com/founden-bot/slashtype.nvim)
 - **Emacs 27.1+** (`use-package :vc` / `straight.el` / `capf`): [slashtype.co/emacs](https://slashtype.co/emacs) · [founden-bot/slashtype.el](https://github.com/founden-bot/slashtype.el)
@@ -80,7 +80,7 @@ curl -fsSL https://slashtype.co/install | sh
 
 ## AI Assistants & Remote MCP Server (Claude, ChatGPT, Cursor)
 
-Connect Slashtype's public, read-only Streamable HTTP MCP server to browse 35 CC BY 4.0 Mac & team snippet packs (436 shortcuts), convert snippet libraries between TextExpander, Raycast, Alfred, Espanso, aText, and macOS `.plist`, and audit shortcut triggers for collisions:
+Connect Slashtype's public, read-only Streamable HTTP MCP server to browse 36 CC BY 4.0 Mac & team snippet packs (499 shortcuts), convert snippet libraries between TextExpander, Raycast, Alfred, Espanso, aText, and macOS `.plist`, and audit shortcut triggers for collisions:
 
 - **One-click Claude Custom Connector:** [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Slashtype&connectorUrl=https%3A%2F%2Fslashtype.co%2Fapi%2Fmcp)
 - **Full Remote MCP Endpoint (no auth):** `https://slashtype.co/api/mcp`
@@ -96,3 +96,11 @@ From **v0.3.17+** (and **Tab-through `[blanks]` from v0.3.20**), Slashtype runs 
 - **96-character RAM-only buffer:** Never logs keystrokes to disk and never transmits what you type into browser EHRs (**SimplePractice, JaneApp, TherapyNotes, Practice Better, Elation, Athenahealth**). Pastes with `currentHostOnly` (off Universal Clipboard) and restores your prior clipboard immediately.
 - **20 zero-PHI clinical dot-phrases (SOAP, DAP, BIRP, GIRP, MSE, telehealth check, intake, safety screen, after-visit summary, medication follow-up):** [slashtype.co/clinical-notes-text-expander-mac](https://slashtype.co/clinical-notes-text-expander-mac?utm_source=github-slashtype)
 - **HIPAA / BAA honesty:** Slashtype is not a HIPAA Business Associate and does not sign BAAs. Keep zero patient identifiers or PHI inside snippets; store blank structural shells only and enter patient details directly inside your EHR.
+
+## Interactive 20-Snippet Role Packs (Free on 1 Computer, Tab-Through `[blanks]`)
+
+- **Technical Recruiters & Hiring (Mac & iPhone):** [slashtype.co/recruiting-text-expander-mac](https://slashtype.co/recruiting-text-expander-mac?utm_source=github-slashtype)
+- **Executive Assistants & Chiefs of Staff (zero mailbox OAuth):** [slashtype.co/executive-assistant-text-expander-mac](https://slashtype.co/executive-assistant-text-expander-mac?utm_source=github-slashtype)
+- **Multilingual Customer Success Leads (EN/DE/FR/ES/NL/JA, CJK IME safe):** [slashtype.co/multilingual-customer-success-text-expander-mac](https://slashtype.co/multilingual-customer-success-text-expander-mac?utm_source=github-slashtype)
+- **2027 Renewal Comparison (TextExpander vs Raycast Pro vs Slashtype):** [slashtype.co/textexpander-vs-raycast-snippets](https://slashtype.co/textexpander-vs-raycast-snippets?utm_source=github-slashtype)
+- **January 2027 Renewal Savings Calculator:** [slashtype.co/savings-calculator](https://slashtype.co/savings-calculator?utm_source=github-slashtype)
