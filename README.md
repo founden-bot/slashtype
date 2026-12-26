@@ -14,7 +14,7 @@
 
 ## Why Mac users switch to Slashtype
 
-1. **One-time purchase, no per-seat subscription tax:** Free forever for 20 snippets on 1 Mac. Personal is **$39 once for life** (unlimited snippets on up to 5 computers, Mac or Windows, for personal and work use, or $24/year). Teams pay **$240/year flat** for up to 25 Macs (vs. $3,000/year for 25 seats on TextExpander Business).
+1. **One-time purchase, no per-seat subscription tax:** Free forever for 20 snippets on 1 Mac. Personal is **$39 once for life** (unlimited snippets on up to 5 computers, Mac or Windows, for personal and work use, or $24/year). Teams pay **$99/year flat** for up to 10 computers (Q1 Team Starter) or **$240/year flat** for up to 25 computers (vs. $1,200–$3,000/year on TextExpander Business).
 2. **Works the moment you open it:** no account needed. It starts with three ready snippets and keeps up to 20 of your own on your Mac for free. It speaks 29 languages.
 3. **Built-in cloud sync + offline cache:** Edits made in the native Swift desktop app or on the web reach every connected Mac in ~15 seconds, even across different Apple IDs (work Mac + personal Mac), with a local copy for offline expansion.
 4. **Works in every Mac app and remote session:** Mail, Slack, Safari, Chrome, VS Code, Cursor, Xcode, Terminal, iTerm2, Warp, and Ghostty, plus layout-aware typing inside Screen Sharing, Parsec, VNC, and RDP.
@@ -29,7 +29,7 @@ brew install --cask founden-bot/slashtype/slashtype
 ```
 
 ### Direct notarized DMG
-Download the [notarized disk image](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) and drag **Slashtype.app** into Applications. For this exact version, the [signed ZIP](https://github.com/founden-bot/slashtype/releases/download/v0.3.18/Slashtype-0.3.18.zip) (0.3.18) has SHA-256 `8eb64430995fd637ece8f366af32c69d6707d49b0c85b2c93cb1ecb870896327`.
+Download the [notarized disk image](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) and drag **Slashtype.app** into Applications. For this exact version, the [signed ZIP](https://github.com/founden-bot/slashtype/releases/download/v0.3.20/Slashtype-0.3.20.zip) (0.3.20) has SHA-256 `819b2549c2030deae907facbe8c2dd832e73f0838f9f1b6838325155a80f07d7`.
 
 ### Start
 
