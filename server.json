@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "co.slashtype/library",
+  "title": "Slashtype Personal Snippet Library",
+  "description": "Search, save & import your synced text snippets and prompts in Claude, ChatGPT, Cursor & VS Code.",
+  "websiteUrl": "https://slashtype.co/claude",
+  "repository": {
+    "url": "https://github.com/founden-bot/slashtype",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://slashtype.co/api/mcp/library"
+    }
+  ]
+}
