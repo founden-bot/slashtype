@@ -106,3 +106,25 @@ From **v0.3.17+** (and **Tab-through `[blanks]` from v0.3.20**), Slashtype runs 
 - **Multilingual Customer Success Leads (EN/DE/FR/ES/NL/JA, CJK IME safe):** [slashtype.co/multilingual-customer-success-text-expander-mac](https://slashtype.co/multilingual-customer-success-text-expander-mac?utm_source=github-slashtype)
 - **2027 Renewal Comparison (TextExpander vs Raycast Pro vs Slashtype):** [slashtype.co/textexpander-vs-raycast-snippets](https://slashtype.co/textexpander-vs-raycast-snippets?utm_source=github-slashtype)
 - **January 2027 Renewal Savings Calculator:** [slashtype.co/savings-calculator](https://slashtype.co/savings-calculator?utm_source=github-slashtype)
+## Remote MCP Servers & AI Assistant Discovery (Glama & Official MCP Registry)
+
+Connect your synced snippet library directly to **Claude**, **ChatGPT**, **Cursor**, **VS Code**, and **Claude Code** via OAuth 2.1 Streamable HTTP (RFC 9728 / RFC 8414 / RFC 7591):
+
+- **Personal Library Remote MCP (`co.slashtype/library@1.0.0`):** `https://slashtype.co/api/mcp/library` — [Setup Guide](https://slashtype.co/claude?utm_source=github-slashtype) | [Glama Connector](https://glama.ai/mcp/connectors/co.slashtype/library) | [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=co.slashtype/library)
+- **Public Switcher & Pack Remote MCP (`co.slashtype/slashtype@1.3.0`):** `https://slashtype.co/api/mcp` — [Glama Connector](https://glama.ai/mcp/connectors/co.slashtype/slashtype) | [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=co.slashtype/slashtype)
+
+[![Slashtype Personal Snippet Library MCP connector](https://glama.ai/mcp/connectors/co.slashtype/library/badges/score.svg)](https://glama.ai/mcp/connectors/co.slashtype/library)
+[![Slashtype Mac & Team Snippet Packs MCP connector](https://glama.ai/mcp/connectors/co.slashtype/slashtype/badges/score.svg)](https://glama.ai/mcp/connectors/co.slashtype/slashtype)
+
+## January 2027 Renewal Comparison (Mac, Windows, iPhone, Android & Browsers)
+
+| Expander | Solo Price | 10-Person Team (1 yr) | Built-in Cloud Sync | Migration |
+| --- | --- | --- | --- | --- |
+| **Slashtype** | **Free (20 snippets, 1 computer)** or **$39 once** (5 computers, personal + work) | **$240/yr flat** (up to 25 computers) | Yes (Mac, Windows, iOS, Android, browsers) | 1-click CSV/JSON/YAML check & import |
+| **TextExpander** | $60/yr (Pro) | $1,200/yr (Business, $120/user/yr) | Yes | [Switch from TextExpander](https://slashtype.co/textexpander-alternative?utm_source=github-slashtype) |
+| **Raycast Pro** | $96/yr (Cloud Sync) | $960/yr ($96/user/yr) | Pro only | [Sync Raycast snippets](https://slashtype.co/raycast-snippets?utm_source=github-slashtype) |
+| **Typinator** | $59.99 private-only / $79.99/yr work | $799.90/yr | Folder/iCloud | [Switch from Typinator](https://slashtype.co/typinator-alternative?utm_source=github-slashtype) |
+| **Espanso** | Free (GPL-3.0) | Free (manual YAML/Git sync) | Manual folder/Git symlink | [Import Espanso YAML](https://slashtype.co/espanso-alternative?utm_source=github-slashtype) |
+
+- **One-line Mac install:** `curl -fsSL https://slashtype.co/install/github | sh`
+- **One-line Windows PowerShell install:** `irm https://slashtype.co/install.ps1 | iex`
