@@ -128,3 +128,14 @@ Connect your synced snippet library directly to **Claude**, **ChatGPT**, **Curso
 
 - **One-line Mac install:** `curl -fsSL https://slashtype.co/install/github | sh`
 - **One-line Windows PowerShell install:** `irm https://slashtype.co/install.ps1 | iex`
+
+
+### Migrate from TextExpander, Raycast, Espanso, or Alfred in Terminal
+
+Convert any existing snippet export 100% locally (or export 8 ready-to-use vertical snippet packs with 127 shortcuts):
+
+```bash
+brew install founden-bot/slashtype/slashtype-convert
+slashtype-convert textexpander.csv --to slashtype -o slashtype.json --seats 10
+slashtype-convert --list-packs
+```
