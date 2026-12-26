@@ -14,7 +14,7 @@
 
 ## Why Mac users switch to Slashtype
 
-1. **One-time purchase, no per-seat subscription tax:** Free forever for 20 snippets on 1 Mac. Personal is **$39 once for life** (unlimited snippets on up to 5 Macs, or $24/year). Teams pay **$240/year flat** for up to 25 Macs (vs. $3,000/year for 25 seats on TextExpander Business).
+1. **One-time purchase, no per-seat subscription tax:** Free forever for 20 snippets on 1 Mac. Personal is **$39 once for life** (unlimited snippets on up to 5 computers, Mac or Windows, for personal and work use, or $24/year). Teams pay **$240/year flat** for up to 25 Macs (vs. $3,000/year for 25 seats on TextExpander Business).
 2. **Works the moment you open it:** no account needed. It starts with three ready snippets and keeps up to 20 of your own on your Mac for free. It speaks 29 languages.
 3. **Built-in cloud sync + offline cache:** Edits made in the native Swift desktop app or on the web reach every connected Mac in ~15 seconds, even across different Apple IDs (work Mac + personal Mac), with a local copy for offline expansion.
 4. **Works in every Mac app and remote session:** Mail, Slack, Safari, Chrome, VS Code, Cursor, Xcode, Terminal, iTerm2, Warp, and Ghostty, plus layout-aware typing inside Screen Sharing, Parsec, VNC, and RDP.
@@ -48,7 +48,7 @@ curl -fsSL https://slashtype.co/install | sh
 |---|---|---|---|---|
 | **Slashtype** | Free (20) / $39 once (5 Macs) / $240/yr Team (25 Macs) | One-time or optional subscription | Built-in cloud + offline cache | 18 Dec 2026 |
 | TextExpander | $60/yr Pro / $120/yr Business per user | Subscription only | Own cloud | 12 Dec 2026 |
-| Typinator | $59.99 once (2 Macs) / $39.99/yr (3 devices) | One-time or yearly | iCloud / Dropbox / NAS folder | 12 Dec 2026 |
+| Typinator | $59.99 once (2 Macs) / $39.99/yr (3 devices), private use only; $79.99/yr per person for work | One-time or yearly | iCloud / Dropbox / NAS folder | 26 Dec 2026 |
 | aText | $29.99 once (5 Macs) / $4.99/yr (3 computers) | One-time or yearly | Cloud folder (iCloud/Dropbox) | 12 Dec 2026 |
 | Espanso | Free (open source, GPL-3.0) | Free | Manual Git / Dropbox symlink | 30 Nov 2026 |
 | Raycast Snippets | Free 1 Mac / $96/yr Pro for Cloud Sync | Subscription for sync | Raycast Pro cloud | 12 Dec 2026 |
