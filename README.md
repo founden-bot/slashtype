@@ -20,7 +20,7 @@ Comparing first? [Text expanders without a subscription](https://slashtype.co/te
 2. **Works the moment you open it:** no account needed. It finds the snippets you already have in Espanso, Alfred and the Mac's own text replacements and offers to bring them over (from 0.3.21), starts with three ready ones, and keeps up to 20 on your Mac for free. It speaks 29 languages.
 3. **Built-in cloud sync + offline cache:** Edits made in the native Swift desktop app or on the web reach every connected Mac in ~15 seconds, even across different Apple IDs (work Mac + personal Mac), with a local copy for offline expansion.
 4. **Works in every Mac app and remote session:** Mail, Slack, Safari, Chrome, VS Code, Cursor, Xcode, Terminal, iTerm2, Warp, and Ghostty, plus layout-aware typing inside Screen Sharing, Parsec, VNC, and RDP.
-5. **One-step import from existing expanders:** In the app, choose File > Import Existing Snippets and drop your export there, no account needed. Or on the website, drag and drop TextExpander (`.csv` and `.textexpander`), Raycast Export Snippets (`.json`), Alfred (`.alfredsnippets`), Espanso (`base.yml`), aText (`.csv`), Typinator (`.csv`/`.tsv`), or macOS Text Substitutions (`.plist`) at [slashtype.co/import-snippets](https://slashtype.co/import-snippets). Dynamic placeholders (`%clipboard`, `%|`, date/time macros) convert automatically into `{clipboard}`, `{cursor}`, `{date}`, `{time}`, `{datetime}`, `{day}`, and `{uuid}`.
+5. **One-step import from existing expanders:** In the app, choose File > Import Existing Snippets and drop your export there, no account needed. Or on the website, drag and drop TextExpander (`.csv` and `.textexpander`), Raycast Export Snippets (`.json`), Text Blaze's Export all folders (`.json`, in the app from 0.3.22), Alfred (`.alfredsnippets`), Espanso (`base.yml`), aText (`.csv`), Typinator (`.csv`/`.tsv`), or macOS Text Substitutions (`.plist`) at [slashtype.co/import-snippets](https://slashtype.co/import-snippets). Dynamic placeholders (`%clipboard`, `%|`, date/time macros) convert automatically into `{clipboard}`, `{cursor}`, `{date}`, `{time}`, `{datetime}`, `{day}`, and `{uuid}`.
 6. **Privacy-first architecture:** Keeps only the last 96 typed characters in RAM to match keywords, ignores secure password fields, never writes keystrokes to disk, and never sends keystrokes to any server.
 
 ## Leaving TextExpander, Magical or PhraseExpress
@@ -41,7 +41,7 @@ brew install --cask founden-bot/slashtype/slashtype
 ```
 
 ### Direct notarized DMG
-Download the [notarized disk image](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) and drag **Slashtype.app** into Applications. For this exact version, the [signed ZIP](https://github.com/founden-bot/slashtype/releases/download/v0.3.21/Slashtype-0.3.21.zip) (0.3.21) has SHA-256 `baf7a4264c4d53d35ba15707ef7719905256bab732023c124dfc16216eca0f91`.
+Download the [notarized disk image](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) and drag **Slashtype.app** into Applications. For this exact version, the [signed ZIP](https://github.com/founden-bot/slashtype/releases/download/v0.3.22/Slashtype-0.3.22.zip) (0.3.22) has SHA-256 `097e720e8dbbe337c0cb2207f7c83afdd19f52f37d0fb4ef87c0c29368e137c9`.
 
 ### Start
 
