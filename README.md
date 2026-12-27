@@ -1,6 +1,6 @@
 # Slashtype for Mac
 
-**Text expander without a subscription: type `/keyword` in any app and it becomes your full text. A native Mac app, with a [Windows app](https://github.com/founden-bot/slashtype-windows) that shares the same snippets. Free for 20 snippets without an account, or $39 once for up to 5 computers, Mac and Windows mixed. Setapp sells a separate edition for up to 3 Macs.**
+**Text expander without a subscription: type `/keyword` in any app and it becomes your full text. A native Mac app, with apps for [Windows](https://github.com/founden-bot/slashtype-windows), [iPhone and iPad](https://github.com/founden-bot/slashtype-ios) and [Android](https://github.com/founden-bot/slashtype-android) that use the same snippets. Free for 20 snippets without an account, or $39 once for up to 5 computers, Mac and Windows mixed, with your phones at no extra cost. Setapp sells a separate edition for up to 3 Macs.**
 
 - **Website:** [slashtype.co](https://slashtype.co)
 - **Direct notarized macOS Universal DMG:** [Download Slashtype for Mac](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) (Apple Silicon + Intel, macOS 13+)
@@ -22,6 +22,10 @@ Comparing first? [Text expanders without a subscription](https://slashtype.co/te
 4. **Works in every Mac app and remote session:** Mail, Slack, Safari, Chrome, VS Code, Cursor, Xcode, Terminal, iTerm2, Warp, and Ghostty, plus layout-aware typing inside Screen Sharing, Parsec, VNC, and RDP.
 5. **One-step import from existing expanders:** In the app, choose File > Import Existing Snippets and drop your export there, no account needed. Or on the website, drag and drop TextExpander (`.csv` and `.textexpander`), Raycast Export Snippets (`.json`), Text Blaze's Export all folders (`.json`, in the app from 0.3.22), Alfred (`.alfredsnippets`), Espanso (`base.yml`), aText (`.csv`), Typinator (`.csv`/`.tsv`), or macOS Text Substitutions (`.plist`) at [slashtype.co/import-snippets](https://slashtype.co/import-snippets). Dynamic placeholders (`%clipboard`, `%|`, date/time macros) convert automatically into `{clipboard}`, `{cursor}`, `{date}`, `{time}`, `{datetime}`, `{day}`, and `{uuid}`.
 6. **Privacy-first architecture:** Keeps only the last 96 typed characters in RAM to match keywords, ignores secure password fields, never writes keystrokes to disk, and never sends keystrokes to any server.
+
+## Mac, Windows, iPhone and Android with one library
+
+**Is there one text expander for Mac, Windows, iPhone and Android that is paid once?** Yes, Slashtype: $39 once covers up to 5 computers, Mac and Windows mixed, and the [iPhone, iPad](https://slashtype.co/iphone) and [Android](https://slashtype.co/android) apps connect to the same library at no extra cost. LazyBoard ($24 a year) and TextExpander ($60 a year) run on the same four systems by subscription. [How it works on each device](https://slashtype.co/text-expander-mac-windows-iphone?utm_source=github-slashtype).
 
 ## Leaving TextExpander, Magical or PhraseExpress
 
