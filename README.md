@@ -1,6 +1,6 @@
 # Slashtype for Mac
 
-**Native Swift macOS desktop app and menu bar companion for plain-text snippets, with built-in cloud sync across up to 5 Macs for $39 once direct (no subscription). Setapp sells a separate edition for up to 3 Macs.**
+**Text expander without a subscription: type `/keyword` in any app and it becomes your full text. A native Mac app, with a [Windows app](https://github.com/founden-bot/slashtype-windows) that shares the same snippets. Free for 20 snippets without an account, or $39 once for up to 5 computers, Mac and Windows mixed. Setapp sells a separate edition for up to 3 Macs.**
 
 - **Website:** [slashtype.co](https://slashtype.co)
 - **Direct notarized macOS Universal DMG:** [Download Slashtype for Mac](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) (Apple Silicon + Intel, macOS 13+)
@@ -23,6 +23,16 @@ Comparing first? [Text expanders without a subscription](https://slashtype.co/te
 5. **One-step import from existing expanders:** In the app, choose File > Import Existing Snippets and drop your export there, no account needed. Or on the website, drag and drop TextExpander (`.csv` and `.textexpander`), Raycast Export Snippets (`.json`), Alfred (`.alfredsnippets`), Espanso (`base.yml`), aText (`.csv`), Typinator (`.csv`/`.tsv`), or macOS Text Substitutions (`.plist`) at [slashtype.co/import-snippets](https://slashtype.co/import-snippets). Dynamic placeholders (`%clipboard`, `%|`, date/time macros) convert automatically into `{clipboard}`, `{cursor}`, `{date}`, `{time}`, `{datetime}`, `{day}`, and `{uuid}`.
 6. **Privacy-first architecture:** Keeps only the last 96 typed characters in RAM to match keywords, ignores secure password fields, never writes keystrokes to disk, and never sends keystrokes to any server.
 
+## Leaving TextExpander, Magical or PhraseExpress
+
+We make Slashtype, so each answer also names the others. Every price was read on the maker's own page: [21 text expanders compared](https://founden-bot.github.io/mac-text-expander-benchmarks-2027/).
+
+**Is there a TextExpander alternative without a subscription?** Yes, several. TextExpander costs $60 a year. Slashtype costs $39 once for up to 5 computers, Mac and Windows mixed, with sync built in. For one Mac alone, TypeSnap ($17.99 once) and TypeFire (free) cost less, and aText ($29.99 once) keeps formatted text and pictures, which Slashtype does not. In Slashtype, choose File > Import Existing Snippets and pick the CSV or `.textexpander` file you exported.
+
+**What replaces Magical on a Mac?** Magical is a Chrome extension, so its shortcuts stop at Mail, Slack's app, Messages and Terminal. Slashtype types in every app, and its [extension for Edge and Firefox](https://github.com/founden-bot/slashtype-browser-extension) uses the same snippets. If you only type in Chrome, Text Blaze (free with limits) fits better.
+
+**Is there a PhraseExpress alternative for both Mac and Windows?** PhraseExpress costs $99.95 once per person for work, for either Windows or Mac. Slashtype covers both for $39 once, up to 5 computers. Espanso is free on both if you like text files. PhraseExpress stays the better choice for forms, Word documents and macros. It cannot export all phrases at once: print the phrase list with its triggers to a PDF, copy the ones you use into a sheet with two columns, keyword and text, and save that as a CSV for Slashtype.
+
 ## Install on macOS
 
 ### Homebrew Cask (recommended)
@@ -31,13 +41,13 @@ brew install --cask founden-bot/slashtype/slashtype
 ```
 
 ### Direct notarized DMG
-Download the [notarized disk image](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) and drag **Slashtype.app** into Applications. For this exact version, the [signed ZIP](https://github.com/founden-bot/slashtype/releases/download/v0.3.20/Slashtype-0.3.20.zip) (0.3.20) has SHA-256 `819b2549c2030deae907facbe8c2dd832e73f0838f9f1b6838325155a80f07d7`.
+Download the [notarized disk image](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) and drag **Slashtype.app** into Applications. For this exact version, the [signed ZIP](https://github.com/founden-bot/slashtype/releases/download/v0.3.21/Slashtype-0.3.21.zip) (0.3.21) has SHA-256 `baf7a4264c4d53d35ba15707ef7719905256bab732023c124dfc16216eca0f91`.
 
 ### Start
 
 1. Open Slashtype from Applications. Three ready snippets are there; add your own.
 2. Allow Slashtype in **System Settings → Privacy & Security → Accessibility**, then type `/date` in Notes to try one.
-3. Want to edit in your browser or sync across up to 5 Macs with Personal ($39 once)? Choose **Connect** in the app, sign in or create an account, and check that the codes match. Your snippets come along.
+3. Want to edit in your browser or sync up to 5 computers, Mac and Windows, with Personal ($39 once)? Choose **Connect** in the app, sign in or create an account, and check that the codes match. Your snippets come along.
 
 ### Terminal one-liner
 ```bash
@@ -48,7 +58,7 @@ curl -fsSL https://slashtype.co/install | sh
 
 | App | Price | Billing Model | Multi-Mac Sync | Verified |
 |---|---|---|---|---|
-| **Slashtype** | Free (20) / $39 once (5 Macs) / $240/yr Team (25 Macs) | One-time or optional subscription | Built-in cloud + offline cache | 18 Dec 2026 |
+| **Slashtype** | Free (20) / $39 once (5 computers, Mac and Windows) / $240/yr Team (25 computers) | One-time or optional subscription | Built-in cloud + offline cache | 27 Dec 2026 |
 | TextExpander | $60/yr Pro / $120/yr Business per user | Subscription only | Own cloud | 12 Dec 2026 |
 | Typinator | $59.99 once (2 Macs) / $39.99/yr (3 devices), private use only; $79.99/yr per person for work | One-time or yearly | iCloud / Dropbox / NAS folder | 26 Dec 2026 |
 | aText | $29.99 once (5 Macs) / $4.99/yr (3 computers) | One-time or yearly | Cloud folder (iCloud/Dropbox) | 12 Dec 2026 |
