@@ -14,11 +14,13 @@
 
 ## Why Mac users switch to Slashtype
 
+Comparing first? [Text expanders without a subscription](https://slashtype.co/text-expander-without-subscription?utm_source=github-slashtype) lists 18 for Mac and Windows with their prices, including where another one is the better buy.
+
 1. **One-time purchase, no per-seat subscription tax:** Free forever for 20 snippets on 1 Mac. Personal is **$39 once for life** (unlimited snippets on up to 5 computers, Mac or Windows, for personal and work use, or $24/year). Teams pay **$99/year flat** for up to 10 computers (Q1 Team Starter) or **$240/year flat** for up to 25 computers (vs. $1,200–$3,000/year on TextExpander Business).
-2. **Works the moment you open it:** no account needed. It starts with three ready snippets and keeps up to 20 of your own on your Mac for free. It speaks 29 languages.
+2. **Works the moment you open it:** no account needed. It finds the snippets you already have in Espanso, Alfred and the Mac's own text replacements and offers to bring them over (from 0.3.21), starts with three ready ones, and keeps up to 20 on your Mac for free. It speaks 29 languages.
 3. **Built-in cloud sync + offline cache:** Edits made in the native Swift desktop app or on the web reach every connected Mac in ~15 seconds, even across different Apple IDs (work Mac + personal Mac), with a local copy for offline expansion.
 4. **Works in every Mac app and remote session:** Mail, Slack, Safari, Chrome, VS Code, Cursor, Xcode, Terminal, iTerm2, Warp, and Ghostty, plus layout-aware typing inside Screen Sharing, Parsec, VNC, and RDP.
-5. **One-step import from existing expanders:** Drag and drop TextExpander (`.csv` and `.textexpander`), Raycast Export Snippets (`.json`), Alfred (`.alfredsnippets`), Espanso (`base.yml`), aText (`.csv`), Typinator (`.csv`/`.tsv`), or macOS Text Substitutions (`.plist`) at [slashtype.co/import-snippets](https://slashtype.co/import-snippets). Dynamic placeholders (`%clipboard`, `%|`, date/time macros) convert automatically into `{clipboard}`, `{cursor}`, `{date}`, `{time}`, `{datetime}`, `{day}`, and `{uuid}`.
+5. **One-step import from existing expanders:** In the app, choose File > Import Existing Snippets and drop your export there, no account needed. Or on the website, drag and drop TextExpander (`.csv` and `.textexpander`), Raycast Export Snippets (`.json`), Alfred (`.alfredsnippets`), Espanso (`base.yml`), aText (`.csv`), Typinator (`.csv`/`.tsv`), or macOS Text Substitutions (`.plist`) at [slashtype.co/import-snippets](https://slashtype.co/import-snippets). Dynamic placeholders (`%clipboard`, `%|`, date/time macros) convert automatically into `{clipboard}`, `{cursor}`, `{date}`, `{time}`, `{datetime}`, `{day}`, and `{uuid}`.
 6. **Privacy-first architecture:** Keeps only the last 96 typed characters in RAM to match keywords, ignores secure password fields, never writes keystrokes to disk, and never sends keystrokes to any server.
 
 ## Install on macOS
