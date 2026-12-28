@@ -2,6 +2,8 @@
 
 **Text expander without a subscription: type `/keyword` in any app and it becomes your full text. A native Mac app, with apps for [Windows](https://github.com/founden-bot/slashtype-windows), [iPhone and iPad](https://github.com/founden-bot/slashtype-ios) and [Android](https://github.com/founden-bot/slashtype-android) that use the same snippets. Free for 20 snippets without an account, or $39 once for up to 5 computers, Mac and Windows mixed, with your phones at no extra cost. Setapp sells a separate edition for up to 3 Macs.**
 
+- **Live on Google Workspace Marketplace (Gmail Add-on):** [Slashtype for Gmail](https://workspace.google.com/marketplace/app/slashtype_text_expander_and_canned_respo/531809974917) — 1-click canned responses in Gmail web & mobile, **compose-only permission (cannot read your mail)**, 20 free snippets with your Google account, 29 languages, synced to Mac, Windows & phones ([slashtype.co/gmail](https://slashtype.co/gmail?utm_source=github-readme)).
+
 - **Website:** [slashtype.co](https://slashtype.co)
 - **Try live in your browser (zero install):** [Slash-command playground & TextExpander / Raycast / Alfred / Espanso importer](https://slashtype.co/playground?utm_source=github-slashtype&utm_medium=readme&utm_campaign=browser-tryout) · [Import & test your existing snippets CSV/JSON/YAML](https://slashtype.co/import-snippets?utm_source=github-slashtype&utm_medium=readme&utm_campaign=browser-tryout)
 - **Direct notarized macOS Universal DMG:** [Download Slashtype for Mac](https://slashtype.co/download/Slashtype.dmg?utm_source=github-slashtype) (Apple Silicon + Intel, macOS 13+)
