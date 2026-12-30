@@ -1,5 +1,8 @@
 # Slashtype for Mac
 
+
+> **New Year 2027 offer (through January 31, 2027):** [Slashtype Personal Lifetime is **$19 once**](https://slashtype.co/deal/newyear?utm_source=github) instead of $39 (code `NEWYEAR27` applied automatically) — unlimited snippets across up to 5 Mac & Windows computers, no subscription. Teams: **$99/yr flat** for up to 10 computers ([Team Starter](https://slashtype.co/pricing?plan=team_starter_year&utm_source=github#plans)).
+
 **Text expander without a subscription: type `/keyword` in any app and it becomes your full text. A native Mac app, with apps for [Windows](https://github.com/founden-bot/slashtype-windows), [iPhone and iPad](https://github.com/founden-bot/slashtype-ios) and [Android](https://github.com/founden-bot/slashtype-android) that use the same snippets. Free for 20 snippets without an account, or $39 once for up to 5 computers, Mac and Windows mixed, with your phones at no extra cost. Setapp sells a separate edition for up to 3 Macs.**
 
 - **Live on Google Workspace Marketplace (Gmail Add-on):** [Slashtype for Gmail](https://workspace.google.com/marketplace/app/slashtype_text_expander_and_canned_respo/531809974917): 1-click canned responses in Gmail web & mobile, **compose-only permission (cannot read your mail)**, 20 free snippets with your Google account, 29 languages, synced to Mac, Windows & phones ([slashtype.co/gmail](https://slashtype.co/gmail?utm_source=github-readme)).
