@@ -1,0 +1,29 @@
+{
+  "name": "slashtype",
+  "displayName": "Slashtype",
+  "version": "1.1.0",
+  "description": "Search, save, and import your cloud-synced text snippets, reusable prompts, and team reply templates inside Grok Bot, Cursor, Claude, and VS Code \u2014 typed in any app on Mac, Windows, iPhone, Android, and browsers with /keyword.",
+  "author": {
+    "name": "Slashtype",
+    "email": "hello@slashtype.co"
+  },
+  "homepage": "https://slashtype.co/claude",
+  "repository": "https://github.com/founden-bot/slashtype",
+  "license": "MIT",
+  "keywords": [
+    "text expander",
+    "snippets",
+    "prompts",
+    "macros",
+    "canned responses",
+    "templates",
+    "productivity",
+    "keyboard shortcuts",
+    "support replies",
+    "mcp",
+    "grok",
+    "cursor"
+  ],
+  "logo": "assets/logo.svg",
+  "mcpServers": "./mcp.json"
+}

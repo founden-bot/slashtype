@@ -1,0 +1,17 @@
+{
+  "name": "slashtype",
+  "owner": {
+    "name": "Slashtype",
+    "email": "hello@slashtype.co"
+  },
+  "metadata": {
+    "description": "Slashtype: cloud-synced text snippets and reusable prompts for Grok Bot, Cursor, Claude, and every app on your computer."
+  },
+  "plugins": [
+    {
+      "name": "slashtype",
+      "source": "./plugin",
+      "description": "Search, save, and import your cloud-synced text snippets, reusable prompts, and team reply templates inside Grok Bot, Cursor, Claude, and VS Code \u2014 typed in any app on Mac, Windows, iPhone, Android, and browsers with /keyword."
+    }
+  ]
+}

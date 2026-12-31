@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "slashtype": {
+      "type": "http",
+      "url": "https://slashtype.co/api/mcp/library"
+    }
+  }
+}
