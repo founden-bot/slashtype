@@ -221,3 +221,7 @@ Browse and download CC BY 4.0 libraries for **Support Ops**, **Zero-PHI Clinical
 - **Interactive Multi-Format Library & Browser Converter:** https://founden-bot.github.io/team-snippet-packs/
 - **4-Format ZIP Release & Python 3 CLI (`convert_snippets.py`):** https://github.com/founden-bot/team-snippet-packs/releases/tag/v2027.01.2-switcher-packs
 - **2027 Offers:** Personal Lifetime **$19 once** with code `NEWYEAR27` through Jan 31, 2027 (reg. `$39` once for 5 Macs/PCs) → https://slashtype.co/deal/newyear · Team Starter **$99/yr flat** for up to 10 computers through Mar 31, 2027 → https://slashtype.co/teams
+
+## About
+
+Founded by [Yuma Heymans](https://x.com/yumahey) at O-mega Enterprise. Read more at [slashtype.co/about](https://slashtype.co/about).
