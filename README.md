@@ -213,3 +213,11 @@ slashtype-convert --list-packs
 - **Telegraph Guides:** [10-App No-Subscription Comparison](https://telegra.ph/Best-Text-Expanders-for-Mac--Windows-Without-a-Subscription-in-2027-10-Apps-Compared-01-02) · [4-Vertical Team TCO Guide](https://telegra.ph/2027-Team-Text-Expander-TCO--Department-Playbooks-Support-Recruiting-Clinical--Legal-01-02)
 - **Are.na Research Index:** [2027 No-Subscription Text Expanders & Cross-Platform Snippet Benchmarks](https://www.are.na/slashtype-research/2027-no-subscription-text-expanders-cross-platform-snippet-benchmarks)
 - **New Year 2027 Offer (Through Jan 31, 2027):** Personal Lifetime **$19** once with code `NEWYEAR27` (reg. $39) at [slashtype.co/deal/newyear](https://slashtype.co/deal/newyear) · Flat-rate Team Starter **$99/yr** (10 computers) / Team **$240/yr** (25 computers) at [slashtype.co/teams](https://slashtype.co/teams).
+
+## Interactive 2027 Multi-Format Snippet Library & Format Converter
+
+Browse and download CC BY 4.0 libraries for **Support Ops**, **Zero-PHI Clinical SOAP/DAP**, **Legal & Paralegal Ops**, and **Recruiting** in **Raycast JSON**, **Alfred `.alfredsnippets`**, **TextExpander / Slashtype CSV**, and **Espanso YAML**, or convert your existing export locally in your browser:
+
+- **Interactive Multi-Format Library & Browser Converter:** https://founden-bot.github.io/team-snippet-packs/
+- **4-Format ZIP Release & Python 3 CLI (`convert_snippets.py`):** https://github.com/founden-bot/team-snippet-packs/releases/tag/v2027.01.2-switcher-packs
+- **2027 Offers:** Personal Lifetime **$19 once** with code `NEWYEAR27` through Jan 31, 2027 (reg. `$39` once for 5 Macs/PCs) → https://slashtype.co/deal/newyear · Team Starter **$99/yr flat** for up to 10 computers through Mar 31, 2027 → https://slashtype.co/teams
